@@ -34,10 +34,12 @@ Vultr目前机器只默认开放SSH端口22，其它一些端口全部需要手�
 
 管理面板
 安装完成后，输入 x-ui 就能看到管理面板，如下图片所示，可以重新查看面板信息 图像
+![](https://files.catbox.moe/xklmji.png)
 
 BBR加速
 内置bbr加速，输入x-ui显示菜单，输入数字15即可自动一键安装bbr加速，提升科学上网速度。
 图像
+![](https://files.catbox.moe/9ym7cj.png)
 
 或者使用以下脚本安装bbr： 四合一 BBR Plus / 原版BBR / 魔改BBR一键脚本（Centos 7, Debian 8/9, Ubuntu 16/18 测试通过）
 
