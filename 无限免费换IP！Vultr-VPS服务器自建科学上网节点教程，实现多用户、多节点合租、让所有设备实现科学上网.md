@@ -10,23 +10,25 @@ MobaXterm:[MobaXterm官网](https://mobaxterm.mobatek.net/)
 
 安装X-ui面板并配置节点
 1、必要更新操作(Debian/Ubuntu)
-`apt update -y && apt install -y curl wget`
+
+<div class="snippet-clipboard-content notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="apt update -y && apt install -y curl wget"><pre class="notranslate"><code>apt update -y && apt install -y curl wget</code></pre></div>
+
 **注意：**如果是centos系统，则分别运行yum update -y和yum install -y curl socat wget
 
 2、安装x-ui
 感谢github FranzKafkaYu大佬开发如此好用的一键脚本
 
-`bash <(curl -Ls https://raw.githubusercontent.com/FranzKafkaYu/x-ui/master/install.sh)`
+<div class="snippet-clipboard-content notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="bash <(curl -Ls https://raw.githubusercontent.com/FranzKafkaYu/x-ui/master/install.sh)"><pre class="notranslate"><code>bash <(curl -Ls https://raw.githubusercontent.com/FranzKafkaYu/x-ui/master/install.sh)</code></pre></div>
 
 手动开放端口
 Vultr目前机器只默认开放SSH端口22，其它一些端口全部需要手动开放，依次复制以下命令运行就行!注意，以下操作仅适用于Ubuntu 20.04版本系统，请在Vultr部署时选择这个版本系统
 首先，需要安装防火墙，复制以下命令到ssh中运行就行
 
-`apt-get install firewalld -y && firewall-cmd --zone=public --add-port=22/tcp --permanent && firewall-cmd --reload`
+<div class="snippet-clipboard-content notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="apt-get install firewalld -y && firewall-cmd --zone=public --add-port=22/tcp --permanent && firewall-cmd --reload"><pre class="notranslate"><code>apt-get install firewalld -y && firewall-cmd --zone=public --add-port=22/tcp --permanent && firewall-cmd --reload</code></pre></div>
 
 根据你获取的节点信息，记下节点信息中的端口（port）号，将记下的端口号替换到下方命令中的『端口』两字中，即是完整命令，运行即可、当然，x-ui面板的端口首先要开放
 
-`firewall-cmd --zone=public --add-port=端口/tcp --permanent && firewall-cmd --reload`
+<div class="snippet-clipboard-content notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="firewall-cmd --zone=public --add-port=端口/tcp --permanent && firewall-cmd --reload"><pre class="notranslate"><code>firewall-cmd --zone=public --add-port=端口/tcp --permanent && firewall-cmd --reload</code></pre></div>
 
 注意，后续如果重新配置节点信息，端口有变动，切记重新运行以上放行端口的命令，不然会导致节点无法使用，切记
 
@@ -43,7 +45,7 @@ BBR加速
 
 或者使用以下脚本安装bbr： 四合一 BBR Plus / 原版BBR / 魔改BBR一键脚本（Centos 7, Debian 8/9, Ubuntu 16/18 测试通过）
 
-`wget -N --no-check-certificate "https://raw.githubusercontent.com/chiakge/Linux-NetSpeed/master/tcp.sh" && chmod +x tcp.sh && ./tcp.sh`
+<div class="snippet-clipboard-content notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="wget -N --no-check-certificate "https://raw.githubusercontent.com/chiakge/Linux-NetSpeed/master/tcp.sh" && chmod +x tcp.sh && ./tcp.sh"><pre class="notranslate"><code>wget -N --no-check-certificate "https://raw.githubusercontent.com/chiakge/Linux-NetSpeed/master/tcp.sh" && chmod +x tcp.sh && ./tcp.sh</code></pre></div>
 
 客户端下载
 V2Ray-windows客户端：[v2rayN下载](https://github.com/2dust/v2rayN/releases)
