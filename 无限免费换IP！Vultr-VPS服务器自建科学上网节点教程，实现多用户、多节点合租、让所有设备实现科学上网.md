@@ -22,6 +22,10 @@ MobaXterm:[MobaXterm官网](https://mobaxterm.mobatek.net/)
 
 **注意：**如果是centos系统，则分别运行yum update -y和yum install -y curl socat wget
 
+关闭防火墙(vultr需要手动关闭)
+
+<div class="snippet-clipboard-content notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="sudo ufw disable"><pre class="notranslate"><code>sudo ufw disable</code></pre></div>
+
 2、安装x-ui
 
 感谢github FranzKafkaYu大佬开发如此好用的一键脚本
