@@ -42,11 +42,17 @@
 第八步 设置这几行即可（经常修改代码的小盆友都知道怎么修改了）
 
   - PanelType: "SSpanel" # Panel type: SSpanel, NewV2board, PMpanel, Proxypanel, V2RaySocks, GoV2Panel, BunPanel
+
     ApiConfig:
+
       ApiHost: "http://127.0.0.1:667"
+
       ApiKey: "123"
+
       NodeID: 41
+
       NodeType: V2ray # Node type: V2ray, Vmess, Vless, Shadowsocks, Trojan, Shadowsocks-Plugin
+
 
 第九步 重启XrayR
 
