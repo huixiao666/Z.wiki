@@ -2,23 +2,31 @@
 
 第一步 必要更新操作(Debian/Ubuntu)
 
-`apt update -y && apt install -y curl socat  wget`
+<div class="snippet-clipboard-content notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="apt update -y && apt install -y curl socat  wget"><pre class="notranslate"><code>apt update -y && apt install -y curl socat  wget</code></pre></div>
 
 
 第二步 关闭防火墙(vultr需要手动关闭)
 
-`sudo ufw disable`
+<div class="snippet-clipboard-content notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="sudo ufw disable"><pre class="notranslate"><code>sudo ufw disable</code></pre></div>
+
 
 第三步 搭建xrayr架构
-`bash <(curl -Ls https://raw.githubusercontent.com/XrayR-project/XrayR-release/master/install.sh)`
+
+
+<div class="snippet-clipboard-content notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="bash <(curl -Ls https://raw.githubusercontent.com/XrayR-project/XrayR-release/master/install.sh)"><pre class="notranslate"><code>bash <(curl -Ls https://raw.githubusercontent.com/XrayR-project/XrayR-release/master/install.sh)</code></pre></div>
+
 
 第四步 手动开放Vultr VPS服务器22端口
 
-`apt-get install firewalld -y && firewall-cmd --zone=public --add-port=22/tcp --permanent && firewall-cmd --reload`
+
+<div class="snippet-clipboard-content notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="apt-get install firewalld -y && firewall-cmd --zone=public --add-port=22/tcp --permanent && firewall-cmd --reload"><pre class="notranslate"><code>apt-get install firewalld -y && firewall-cmd --zone=public --add-port=22/tcp --permanent && firewall-cmd --reload</code></pre></div>
+
 
 第五步 手动开放端口首先要开放（设置连接端口和服务器端口可以一样的）比如我设置了2085
 
-firewall-cmd --zone=public --add-port=端口/tcp --permanent && firewall-cmd --reload
+
+<div class="snippet-clipboard-content notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="firewall-cmd --zone=public --add-port=端口/tcp --permanent && firewall-cmd --reload"><pre class="notranslate"><code>firewall-cmd --zone=public --add-port=端口/tcp --permanent && firewall-cmd --reload</code></pre></div>
+
 
 第六步 打开 /etc/XrayR/config.yml文件
 
@@ -42,4 +50,5 @@ firewall-cmd --zone=public --add-port=端口/tcp --permanent && firewall-cmd --r
 
 第九步 重启XrayR
 
-`xrayr restart`
+
+<div class="snippet-clipboard-content notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="xrayr restart"><pre class="notranslate"><code>xrayr restart</code></pre></div>
