@@ -30,11 +30,16 @@
 
 第六步 打开 /etc/XrayR/config.yml文件
 
+
 51行比如--->FallBackConfigs:  # Support multiple fallbacks
+
 51行以下全部删掉即可
 
+
 第七步 机场面板设置
+
 节点地址--->任何服务器都可以--->机场服务器都可以设置
+
 
 连接端口和服务器端口--->2085   (看第五步)
 
