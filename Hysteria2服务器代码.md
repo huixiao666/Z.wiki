@@ -1,4 +1,4 @@
-`listen: :8443
+listen: :8443
 
 acme:
   domains:
@@ -41,4 +41,4 @@ obfs:
 
 transport:
   udp:
-    hopInterval: 30s`
+    hopInterval: 30s
